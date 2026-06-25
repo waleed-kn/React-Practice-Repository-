@@ -7,14 +7,11 @@ function MapObject() {
     return (
         <>
             {users.map((user) => (
-                <div>
-                    <h1>{user.id}</h1>
+                <div key={user.id}>
                     <h2>{user.name}</h2>
-                    <h3>{user.age}</h3>
+                    <p>Age: {user.age}</p>
                 </div>
-
             ))}
-
         </>
     );
 

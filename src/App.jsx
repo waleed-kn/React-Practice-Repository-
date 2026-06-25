@@ -22,6 +22,7 @@ import FruitsMap from './FruitsMap';
 import Map from './Map';
 import NumMap from './NumMap';
 import TodoList from './TodoList';
+import MapObject from './MapObject';
 function App() {
   return (
     <>
