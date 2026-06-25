@@ -23,7 +23,8 @@ import Map from './Map';
 import NumMap from './NumMap';
 import TodoList from './TodoList';
 import MapObject from './MapObject';
-import Api from "./Api";
+import Github from "./GIthub";
+// import Api from "./Api";
 
 function App() {
   return (
@@ -55,7 +56,8 @@ function App() {
       <TodoList />
       <FruitsMap />
       <MapObject />
-      <Api />
+      {/* <Api /> */}
+      <Github />
 
     </>
   );

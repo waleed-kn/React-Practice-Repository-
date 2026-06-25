@@ -1,18 +1,18 @@
 import { useState, useEffect } from 'react';
 function Api() {
     const [users, setUsers] = useState([]);
-    const [loading, setLoading] = useState(true); // 👈 new
+    const [loading, setLoading] = useState(true); // 
 
     useEffect(() => {
         fetch("https://jsonplaceholder.typicode.com/users")
             .then((res) => res.json())
             .then((data) => {
                 setUsers(data);
-                setLoading(false); // 👈 new
+                setLoading(false);
             });
     }, []);
 
-    if (loading) return <p>Loading...</p>; // 👈 new
+    if (loading) return <p>Loading...</p>;
 
     return (
         <>
