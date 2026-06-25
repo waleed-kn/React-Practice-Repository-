@@ -18,6 +18,10 @@
 // import Conditional from "./Conditional";
 // import AgeCheck from "./AgeCheck";
 import Button from './Button';
+import FruitsMap from './FruitsMap';
+import Map from './Map';
+import NumMap from './NumMap';
+import TodoList from './TodoList';
 function App() {
   return (
     <>
@@ -43,6 +47,10 @@ function App() {
       <Conditional />
       <AgeCheck /> */}
       <Button />
+      <Map />
+      <NumMap />
+      <TodoList />
+      <FruitsMap />
     </>
   );
 }
