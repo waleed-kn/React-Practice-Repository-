@@ -51,6 +51,8 @@ function App() {
       <NumMap />
       <TodoList />
       <FruitsMap />
+      <MapObject />
+
     </>
   );
 }
