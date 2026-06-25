@@ -1,0 +1,12 @@
+.card {
+  background-color: rgb(230, 173, 173);
+  border: 2px solid black;
+  padding: 20px;
+
+  font-size: 20px;
+  margin: 0px;
+}
+
+.App {
+  color: red;
+}
