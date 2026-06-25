@@ -23,6 +23,7 @@ import Map from './Map';
 import NumMap from './NumMap';
 import TodoList from './TodoList';
 import MapObject from './MapObject';
+import Users from './FetchErr';
 function App() {
   return (
     <>
@@ -53,6 +54,7 @@ function App() {
       <TodoList />
       <FruitsMap />
       <MapObject />
+      <Users />
 
     </>
   );
